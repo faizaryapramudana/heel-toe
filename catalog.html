@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Kendaraan - HEEL & TOE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">HEEL & TOE</div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Beranda</a></li>
+                <li><a href="catalog.html" class="nav-link active">Katalog</a></li>
+                <li><a href="booking.html" class="nav-link">Pesan Sekarang</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Catalog Header -->
+    <section style="background: linear-gradient(135deg, var(--neutral-dark) 0%, var(--primary-dark) 100%); color: white; padding: 3rem 2rem; text-align: center; margin-top: 70px;">
+        <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Koleksi Kendaraan Premium</h1>
+        <p style="font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Pilihan lengkap mobil luxury untuk setiap kebutuhan perjalanan Anda.</p>
+    </section>
+
+    <!-- Filter Section -->
+    <section style="background: var(--primary-light); padding: 2rem; border-bottom: 1px solid var(--neutral-light);">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--primary-dark);">Kategori</label>
+                    <select id="categoryFilter" style="width: 100%; padding: 0.75rem; border: 1px solid var(--neutral-light); border-radius: 6px; font-size: 0.95rem;">
+                        <option value="">Semua Kategori</option>
+                        <option value="sporty">Sporty & Fun</option>
+                        <option value="executive">Executive Class</option>
+                        <option value="classic">Timeless Classics</option>
+                    </select>
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: var(--primary-dark);">Harga Maksimal</label>
+                    <input type="number" id="maxPrice" placeholder="Rp. Maksimal" style="width: 100%; padding: 0.75rem; border: 1px solid var(--neutral-light); border-radius: 6px; font-size: 0.95rem;">
+                </div>
+                <div style="display: flex; align-items: flex-end; gap: 0.5rem;">
+                    <button onclick="filterCars()" class="btn btn-primary" style="flex: 1;">Filter</button>
+                    <button onclick="resetFilter()" class="btn btn-secondary" style="flex: 1;">Reset</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cars Grid -->
+    <div class="cars-container">
+        <div class="cars-grid" id="carsGrid">
+            <!-- Cars will be inserted here by JavaScript -->
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>HEEL & TOE</h4>
+                <p>Solusi rental mobil luxury untuk setiap kebutuhan Anda.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Layanan</h4>
+                <ul>
+                    <li><a href="#">Rental Harian</a></li>
+                    <li><a href="#">Sewa Mingguan</a></li>
+                    <li><a href="#">Paket Khusus</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Kontak</h4>
+                <p>📞 +62-XXX-XXXX-XXXX</p>
+                <p>📧 info@heelandtoe.com</p>
+                <p>📍 Jakarta, Indonesia</p>
+            </div>
+            <div class="footer-section">
+                <h4>Ikuti Kami</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 HEEL & TOE. Semua hak cipta dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="catalog.js"></script>
+</body>
+</html>
